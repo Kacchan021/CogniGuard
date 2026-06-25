@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: TeamIntro
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: "James Ortiz \u2014 IT Ops"
+  senderEmail: j.ortiz@apexlogistics.com
+  subject: Hey! Quick intro from the IT side
+  time: 6:00 AM
+  previewText: Hey! James Ortiz here, IT Operations Lead. Just wanted to say welcome
+    to the team!
+  bodyText: Hey!\n\nJames Ortiz here, IT Operations Lead. Just wanted to say welcome
+    to the team!\n\nIf your computer ever acts up or you need software installed,
+    shoot me an email at this address or swing by my desk on the 3rd floor.\n\nQuick
+    heads up \u2014 I'll never ask you to download remote access tools or enter your
+    password through an email link. If you get something like that, it's not from
+    me.\n\nSee you around!\nJames Ortiz\nIT Operations Lead \u2014 Apex Logistics
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 0
+  threatCategory: Safe
+  scoreValue: 10
+  nistMapping: N/A
+  phishingReasons: []
+  feedbackText: 
+  isDone: 0

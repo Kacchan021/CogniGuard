@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: AdobeSystems 1
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: Adobe Systems
+  senderEmail: license@adobe-renewal-center.com
+  subject: "Your Adobe License Expires Today \u2014 Renew Immediately"
+  time: 1:10 PM
+  previewText: Your Adobe Creative Cloud license is expiring today. Renew now...
+  bodyText: Dear Customer,\n\nYour Adobe Creative Cloud license expires TODAY. To
+    avoid interruption to your work, please renew your subscription immediately.\n\nPlease
+    log in to the portal via the link below.\n\nEnter your Adobe ID and payment information
+    to complete renewal.\n\nThis offer expires at midnight.\n\nAdobe Systems\nLicense
+    Management
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: Renew Now
+  linkUrl: http://renew.adobe-renewal-center.com/offer
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST PR.AT-1: Awareness & Training'
+  phishingReasons:
+  - Sender domain 'adobe-renewal-center.com' is not Adobe's official domain (adobe.com).
+  - Requests payment information through an unofficial link.
+  - Creates false urgency with a midnight deadline.
+  feedbackText: This was a Credential Harvesting attempt. The domain 'adobe-renewal-center.com'
+    is not Adobe's official domain (adobe.com). Legitimate renewal notices come through
+    the Adobe app itself, not via email links requesting payment info.
+  isDone: 0

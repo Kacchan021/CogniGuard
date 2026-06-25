@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: IT Helpdesk
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: "James Ortiz \u2014 IT Ops"
+  senderEmail: it@apexlogIstics.com
+  subject: Remote Support Session Scheduled for Your Device
+  time: '10:30 AM '
+  previewText: A remote support session has been scheduled to resolve reported issues
+    on your workstation...
+  bodyText: Hi Operations Team,\n\nA remote support session has been scheduled to
+    resolve reported performance issues on your workstation.\n\nPlease log in to
+    the portal via the link below.\n\nDo not close this session once it begins. The
+    process will take approximately 15 minutes.\n\nJames Ortiz\nIT Operations
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: Spear Phishing
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender email 'it@apexlogIstics.com' uses a capital 'I' instead of lowercase
+    'l' in 'logistics' \u2014 a homoglyph attack."
+  - The sender 'IT Helpdesk' is not a recognized department. Legitimate support comes
+    from James Ortiz (j.ortiz@apexlogistics.com).
+  - 'his was a Spear Phishing attempt. The sender email ''apexlogIstics.com'' uses
+    a capital ''I'' instead of a lowercase ''l''. The real IT Operations lead is
+    James Ortiz (j.ortiz@apexlogistics.com). Always verify sender domains character-by-character. '
+  feedbackText: This was a Spear Phishing attempt. The sender email 'apexlogIstics.com'
+    uses a capital 'I' instead of a lowercase 'l'. The real IT Operations lead is
+    James Ortiz (j.ortiz@apexlogistics.com). Always verify sender domains character-by-character.
+  isDone: 0

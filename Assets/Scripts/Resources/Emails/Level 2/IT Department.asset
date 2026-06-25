@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: IT Department
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: IT Department
+  senderEmail: "\xECt@apexlog\xECstics.com"
+  subject: "Mandatory Security Patch \u2014 Please Restart Your Device Today. "
+  time: 8:15 AM
+  previewText: 'Our IT team has pushed a critical security patch to all devices.
+    Please restart... '
+  bodyText: Dear Employee,\n\nOur IT team has deployed a critical security patch
+    to all company devices today. To complete the installation, please restart your
+    computer and log back in through the link below to confirm the update was applied
+    successfully.\n\nPlease log in to the portal via the link below.\n\nThis takes
+    less than a minute and ensures your device stays compliant with our security
+    policy.\n\nThank you,\nIT Department
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: 'Confirm Security Update '
+  linkUrl: http://patch-confirm.cornpany.com/verify
+  isPhishing: 1
+  threatCategory: Spear Phishing
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender domain 'apexlog\xECstics.com' uses an accented '\xEC' instead of a normal
+    'i' \u2014 a homoglyph attack that is nearly invisible at a glance."
+  - Legitimate IT departments do not ask employees to confirm patches through an
+    external login link.
+  - The request seems routine and low-stakes, which is exactly what makes it easy
+    to click without scrutiny.
+  feedbackText: "This was a Spear Phishing attack using a homoglyph domain. The 'i'
+    in 'apexlog\xECstics.com' is actually an accented '\xEC' character. The real
+    IT Head is Michael Chen (m.chen@apexlogistics.com). Always check the sender domain
+    character-by-character on suspicious emails."
+  isDone: 0

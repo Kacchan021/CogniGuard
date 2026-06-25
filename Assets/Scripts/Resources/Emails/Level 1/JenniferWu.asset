@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: JenniferWu
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: Jennifer Wu
+  senderEmail: j.wu@clientcorp.com
+  subject: "Re: Proposal Review \u2014 Feedback and Next Steps"
+  time: 3:05 PM
+  previewText: Thank you for sending over the proposal. We've reviewed it and have
+    some feedback...
+  bodyText: "Hi,\\n\\nThank you for sending over the proposal last week. Our team
+    has reviewed it and overall we're very impressed.\\n\\nA few minor points we'd
+    like to discuss:\\n1. Section 3 pricing \\u2014 can we explore a volume discount?\\n2.
+    Timeline \\u2014 is the March deadline flexible by 2 weeks?\\n3. Support terms
+    \\u2014 we'd like to extend from 6 to 12 months\\n\\nCan we schedule a call this
+    week to go over these? Thursday or Friday afternoon works best for us.\\n\\nLooking
+    forward to moving forward!\\n\\nBest,\\nJennifer Wu\\nSenior Procurement Manager\\nClientCorp"
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 0
+  threatCategory: Safe
+  scoreValue: 10
+  nistMapping: N/A
+  phishingReasons: []
+  feedbackText: This was a legitimate email from Jennifer Wu at ClientCorp, a known
+    external client. The domain @clientcorp.com matches the trusted vendor list.
+  isDone: 0

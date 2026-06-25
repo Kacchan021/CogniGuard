@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: AccountsPayable
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: Accounts Payable
+  senderEmail: billing@payables-invoices.net
+  subject: Invoice #INV-9281 Attached - Payment Required
+  time: 9:13 AM
+  previewText: Please find attached invoice #INV-9281 for immediate payment...
+  bodyText: Dear Finance Team,\n\nPlease find attached Invoice #INV-9281 for services
+    rendered last month. The total amount due is $4,750.00.\n\nPayment is required
+    within 48 hours to avoid late fees. Please open the attachment to review the
+    invoice details and process payment.\n\nThank you,\nAccounts Payable Department
+  hasAttachment: 1
+  attachmentName: Invoice_INV-9281.exe
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: Vendor Fraud
+  scoreValue: 10
+  nistMapping: 'NIST PR.AT-1: Awareness & Training'
+  phishingReasons:
+  - Sender domain 'payables-invoices.net' is not Apex Logistics' domain (@apexlogistics.com)
+  - Unexpected invoice attachment from an unknown external sender.
+  - Creates urgency with a 48-hour payment deadline.
+  feedbackText: This was a Vendor Fraud attempt. Apex Logistics only receives invoices
+    from approved vendors like FastTrack Freight (invoices@fasttrackfreight.com).
+    The domain 'payables-invoices.net' is not recognized, and the .exe attachment
+    is a dead giveaway of malware.
+  isDone: 0

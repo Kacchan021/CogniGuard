@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: NetworkAdministrator
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: Cisco Systems
+  senderEmail: admin@apexlogistics-anyconnect.com
+  subject: 'Action Required: Update Your VPN Credentials Before EOD'
+  time: 11:00 AM
+  previewText: Your VPN credentials must be updated today to maintain secure access...
+  bodyText: Hi Operations Team,\n\nA critical vulnerability has been identified in
+    the Cisco AnyConnect VPN client. All Apex Logistics staff must update their client
+    immediately.\n\nPlease log in to the portal via the link below to authenticate
+    and push the patch to your machine.\n\nThis update is mandatory and must be completed
+    before End of Day.\n\nCisco Systems\nNetwork Security
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: Update VPN Client
+  linkUrl: http://vpn-update.company-vpn-update.com/login
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - Sender domain 'apexlogistics-vpn-update.com' is not Apex Logistics' real domain
+    (@apexlogistics.com).
+  - Requests you to enter your current username and password on an external site.
+  - Threatens access revocation to create urgency.
+  feedbackText: This was a Credential Harvesting attempt. Apex Logistics uses Cisco
+    AnyConnect for VPN access (vpn.apexlogistics.com). The domain 'apexlogistics-vpn-update.com'
+    is a lookalike that is not affiliated with the company.
+  isDone: 0

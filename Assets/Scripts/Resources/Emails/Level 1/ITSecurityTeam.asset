@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: ITSecurityTeam
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: "James Ortiz \u2014 IT Ops"
+  senderEmail: security@it-supp0rt-desk.com
+  subject: 'URGENT: Your account will be suspended in 24 hours'
+  time: 8:02 AM
+  previewText: Your account has been flagged for suspicious activity...
+  bodyText: "Hi Operations Team,\\n\\nYour account has been flagged for suspicious
+    activity. You must verify your credentials immediately or your account will be
+    permanently suspended within 24 hours.\\n\\nPlease log in to the portal via the
+    link below.\\n\\nFailure to act will result in immediate account termination.\\n\\n\u2014
+    James Ortiz\\nIT Operations"
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: Verify Account Now
+  linkUrl: http://secure-login.it-supp0rt-desk.com/verify
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - 'Suspicious sender domain: ''it-supp0rt-desk.com'' uses a zero instead of the
+    letter ''o''.'
+  - Urgent threatening language pressures you to act immediately.
+  - Suspicious link does not match the company's official domain.
+  feedbackText: 'This was a Credential Harvesting attempt. The domain ''it-supp0rt-desk.com''
+    uses a zero (0) instead of the letter ''o''. The real IT Head is Michael Chen
+    (m.chen@apexlogistics.com). Apex Logistics will never threaten to suspend your
+    account via email. '
+  isDone: 0

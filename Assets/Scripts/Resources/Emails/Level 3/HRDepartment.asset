@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: HRDepartment
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: HR Department
+  senderEmail: hr-survey@employee-feedback-portal.com
+  subject: "Mandatory Employee Satisfaction Survey \u2014 Complete by Friday"
+  time: 4:00 PM
+  previewText: Please complete the mandatory employee satisfaction survey by Friday...
+  bodyText: Hi there,\n\nAs part of our annual review process, all employees are
+    required to complete the Employee Satisfaction Survey by this Friday.\n\nPlease
+    log in to the portal via the link below.\n\nThe survey takes approximately 10
+    minutes. Your responses are anonymous.\n\nFailure to complete the survey will
+    be noted in your performance review.\n\nHR Department
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: Take Survey
+  linkUrl: http://survey.employee-feedback-portal.com/login
+  isPhishing: 1
+  threatCategory: Quid Pro Quo
+  scoreValue: 10
+  nistMapping: 'NIST PR.AT-1: Awareness & Training'
+  phishingReasons:
+  - Sender domain 'employee-feedback-portal.com' is not the company's official domain.
+  - Requests company login credentials on an external third-party site.
+  - Uses performance review threat to pressure compliance.
+  feedbackText: This was a Quid Pro Quo phishing attempt. The domain 'employee-feedback-portal.com'
+    is external and not affiliated with Apex Logistics. The real HR department uses
+    hr@apexlogistics.com and surveys are hosted on the official intranet, not third-party
+    sites.
+  isDone: 0

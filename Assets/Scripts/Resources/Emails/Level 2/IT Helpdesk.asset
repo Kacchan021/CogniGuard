@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: IT Helpdesk
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: "James Ortiz \u2014 IT Ops"
+  senderEmail: support@helpdesk-remote-assist.org
+  subject: Remote Support Session Scheduled for Your Device
+  time: '10:30 AM '
+  previewText: A remote support session has been scheduled to resolve reported issues
+    on your workstation...
+  bodyText: Hi Operations Team,\n\nA remote support session has been scheduled to
+    resolve reported performance issues on your workstation.\n\nPlease log in to
+    the portal via the link below.\n\nDo not close this session once it begins. The
+    process will take approximately 15 minutes.\n\nJames Ortiz\nIT Operations
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: ' Download Remote Tool '
+  linkUrl: 'http://download.helpdesk-remote-assist.org/tool '
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - 'Sender domain ''helpdesk-remote-assist.org'' is not the company''s official
+    domain. '
+  - "Asks user to download and run an executable from an external link \u2014 a classic
+    malware delivery method. "
+  - 'User never initiated a support request, making this unsolicited and suspicious. '
+  feedbackText: This was a Credential Harvesting attempt. The domain 'helpdesk-remote-assist.org'
+    is not affiliated with Apex Logistics. You never submitted a support ticket,
+    making this unsolicited. Legitimate remote support at Apex is handled by James
+    Ortiz (j.ortiz@apexlogistics.com) and never involves downloading external tools.
+  isDone: 0

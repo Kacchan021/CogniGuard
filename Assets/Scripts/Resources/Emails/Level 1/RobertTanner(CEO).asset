@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: RobertTanner(CEO)
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: Robert Tanner (CEO)
+  senderEmail: r.tanner@apexlogistics-exec.net
+  subject: "Confidential \u2014 Urgent Wire Transfer Needed"
+  time: 11:48 AM
+  previewText: I need you to process a wire transfer immediately. This is time sensitive...
+  bodyText: Hello,\n\nI'm currently in an important meeting and cannot be reached
+    by phone. I need you to process an urgent wire transfer of $12,500 to a vendor
+    account immediately.\n\nThis is time-sensitive and confidential. Please do not
+    discuss this with anyone else.\n\nI will send you the account details shortly.
+    Please confirm you can handle this.\n\nThanks,\nRobert Tanner\nCEO
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: BEC / Whaling
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - Sender domain 'apexlogistics-exec.net' is not Apex Logistics' real domain. Robert
+    Tanner's real email is r.tanner@apexlogistics.com.
+  - Requests urgent financial action while claiming to be unavailable by phone.
+  - "Asks for secrecy \u2014 a classic social engineering tactic."
+  - CEO impersonation (Business Email Compromise).
+  feedbackText: This was a Business Email Compromise (BEC) attempt. The real CEO
+    Robert Tanner uses r.tanner@apexlogistics.com. This email came from 'apexlogistics-exec.net',
+    a completely different domain. Requests for urgent wire transfers with secrecy
+    demands are the #1 sign of BEC fraud.
+  isDone: 0

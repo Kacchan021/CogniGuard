@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: ITDepartment
+  m_EditorClassIdentifier: Assembly-CSharp::EmaildataScriptableObject
+  senderName: "Michael Chen \u2014 IT"
+  senderEmail: it@apexlogIstics.com
+  subject: Scheduled System Maintenance - Saturday 2AM to 6AM
+  time: 9:30 AM
+  previewText: Please be advised that scheduled maintenance will occur this Saturday...
+  bodyText: Dear All,\n\nPlease be advised that our systems will undergo scheduled
+    maintenance this Saturday from 2:00 AM to 6:00 AM.\n\nDuring this time, the following
+    services will be unavailable:\n- Email\n- VPN Access\n- Internal Portal\n\nPlease
+    plan accordingly. We apologize for any inconvenience.\n\nIT Department\nit@apexlogIstics.com
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: Spear Phishing
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender email 'it@apexlogIstics.com' uses a capital 'I' instead of lowercase
+    'l' \u2014 a homoglyph attack."
+  - The sender name 'IT Department' is generic. The real Head of IT is Michael Chen
+    (m.chen@apexlogistics.com).
+  - 
+  feedbackText: This was a Spear Phishing attempt. The domain 'apexlogIstics.com'
+    uses a capital 'I' instead of lowercase 'l'. The real IT Head is Michael Chen
+    (m.chen@apexlogistics.com). Always verify sender emails character-by-character.
+  isDone: 0

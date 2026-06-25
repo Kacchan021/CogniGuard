@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: PayPal Security
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: 'PayPal Security '
+  senderEmail: 'security@paypal-account-alert.com '
+  subject: "Your PayPal Account Has Been Limited \u2014 Action Required"
+  time: 7:45 AM
+  previewText: 'We''ve noticed unusual activity on your PayPal account and have temporarily
+    limited... '
+  bodyText: Hi Operations Team,\n\nWe've noticed unusual activity on your PayPal
+    account. Please click the link below to verify your identity within 48 hours
+    to prevent account limitation.\n\nFailure to act will result in restricted access.
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: 'Verify My Account '
+  linkUrl: 'http://verify.paypal-account-alert.com/secure '
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST PR.AT-1: Awareness & Training'
+  phishingReasons:
+  - 'Sender domain ''paypal-account-alert.com'' is not PayPal''s official domain
+    (paypal.com). '
+  - 'Link does not lead to paypal.com. '
+  - '48-hour threat creates artificial urgency to bypass careful thinking. '
+  feedbackText: "This was a Credential Harvesting attempt. The domain 'paypal-account-alert.com'
+    is not PayPal's real domain (paypal.com). Apex Logistics does not use PayPal
+    for business transactions \u2014 this should be an immediate red flag."
+  isDone: 0

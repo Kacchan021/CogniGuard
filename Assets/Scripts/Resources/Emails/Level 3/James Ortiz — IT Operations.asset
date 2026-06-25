@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: "James Ortiz \u2014 IT Operations"
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: "James Ortiz \u2014 IT Operations "
+  senderEmail: j.ortiz@apexlogistics-itsupport.com
+  subject: 'Follow-Up: Your Helpdesk Ticket #HD-3847 '
+  time: 9:40 AM
+  previewText: 'Hi, following up on your recently submitted helpdesk ticket regarding
+    slow performance... '
+  bodyText: Hi,\n\nI'm following up on your helpdesk ticket #HD-3847 regarding slow
+    system performance reported earlier this week.\n\nWe've identified the issue
+    and have a fix ready. To apply it remotely, I'll need you to log in to our diagnostic
+    portal so I can initiate the session on your end:\nhttp://portal.apexlogistics-itsupport.com/connect\n\nJust
+    sign in with your usual company credentials and I'll take it from there. Shouldn't
+    take more than 10 minutes.\n\nLet me know if you have any trouble accessing it.\n\nThanks,\nJames
+    Ortiz\nIT Operations
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: Access Diagnostic Portal
+  linkUrl: http://portal.company-itsupport.com/connect
+  isPhishing: 1
+  threatCategory: Spear Phishing
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - Sender domain 'apexlogistics-itsupport.com' is a lookalike. James Ortiz's real
+    email is j.ortiz@apexlogistics.com.
+  - 'References a realistic-sounding ticket number to build false familiarity and
+    legitimacy. '
+  - Asks for company credentials on an external site under the guise of a support
+    session.
+  feedbackText: This was a Spear Phishing attack impersonating James Ortiz. The real
+    James Ortiz uses j.ortiz@apexlogistics.com, not 'apexlogistics-itsupport.com'.
+    The email references a realistic ticket number to build false trust and asks
+    for credentials on an external portal.
+  isDone: 0

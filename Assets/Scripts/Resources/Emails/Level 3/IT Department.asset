@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: IT Department
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: IT Department
+  senderEmail: 'it@cornpany.com '
+  subject: "Mandatory Security Patch \u2014 Please Restart Your Device Today. "
+  time: 8:15 AM
+  previewText: 'Our IT team has pushed a critical security patch to all devices.
+    Please restart... '
+  bodyText: Hi Operations Team,\n\nOur IT team has deployed a critical security patch
+    to all company devices today. To complete the installation, please restart your
+    computer and log back in through the link below to confirm the update was applied
+    successfully.\n\nThis takes less than a minute and ensures your device stays
+    compliant with our security policy.\n\nThank you,\nMichael Chen\nHead of IT
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: Spear Phishing
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender domain 'cornpany.com' uses 'rn' instead of 'm' to mimic 'company.com'
+    \u2014 a classic homoglyph attack."
+  - The body text mentions "log back in through the link below" but references no
+    legitimate internal portal.
+  - This was a Spear Phishing attempt using a homoglyph domain. The sender 'it@cornpany.com'
+    uses 'rn' instead of 'm' to disguise itself as 'company.com'. The real IT Head
+    is Michael Chen (m.chen@apexlogistics.com). Always check the sender domain character-by-character.
+  feedbackText: 
+  isDone: 0

@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: Linda Marsh
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: Linda Marsh (CEO)
+  senderEmail: l.marsh@apexlogistics.co
+  subject: 'Quick Favor While I''m Traveling '
+  time: 6:58 AM
+  previewText: Hey, I'm at the airport and running into an issue I need help with
+    quickly...
+  bodyText: Hey,\n\nI'm at the airport heading to the Singapore conference and my
+    corporate card was declined. I need you to purchase $500 in gift cards for the
+    client team immediately.\n\nPlease keep this secret as I do not want anyone to
+    know about this mistake. Email me the redemption codes ASAP.\n\nThanks,\nLinda
+    Marsh\nCEO
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 0
+  linkText: 
+  linkUrl: 
+  isPhishing: 1
+  threatCategory: BEC / Whaling
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender domain 'apexlogistics.co' differs from the real domain 'apexlogistics.com'
+    by just one letter \u2014 '.co' instead of '.com'."
+  - "Gift card requests are a hallmark of social engineering fraud \u2014 no legitimate
+    business transaction uses gift card redemption codes. "
+  - 'Invokes travel and urgency to explain why normal processes can''t be followed. '
+  - Asks for secrecy to prevent the target from consulting colleagues who might catch
+    the scam.
+  feedbackText: "This was a BEC attack. Linda Marsh is the Procurement Lead at Apex
+    Logistics, NOT the CEO \u2014 the CEO is Robert Tanner. The domain 'apexlogistics.co'
+    is missing the 'm' from '.com'. Gift card purchase requests are the #1 sign of
+    social engineering fraud."
+  isDone: 0

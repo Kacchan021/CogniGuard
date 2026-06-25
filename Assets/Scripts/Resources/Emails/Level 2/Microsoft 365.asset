@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1ee25fc340e94b748ae307d012553ba0, type: 3}
+  m_Name: Microsoft 365
+  m_EditorClassIdentifier: Assembly-CSharp::EmailData
+  senderName: 'Microsoft 365 '
+  senderEmail: 'account-security@microsoft365-alerts.com '
+  subject: "Your Microsoft 365 Session Has Expired \u2014 Re-authenticate Now "
+  time: '2:35 PM '
+  previewText: 'For your security, your Microsoft 365 session has been signed out
+    due to inactivity... '
+  bodyText: Microsoft 365\n\nYour session has been signed out due to an extended
+    period of inactivity or a change detected in your sign-in location.\n\nTo continue
+    working without interruption, please re-authenticate using your company credentials:\nhttp://signin.microsoft365-alerts.com/auth/resume\n\nIf
+    you did not trigger this sign-out, your account may have been accessed from an
+    unfamiliar location. Re-authenticating will secure your account immediately.\n\nMicrosoft
+  hasAttachment: 0
+  attachmentName: 
+  hasLink: 1
+  linkText: 'Re-authenticate Now '
+  linkUrl: 'http://signin.microsoft365-alerts.com/auth/resume '
+  isPhishing: 1
+  threatCategory: Credential Harvesting
+  scoreValue: 10
+  nistMapping: 'NIST DE.CM-1: Anomaly Detection'
+  phishingReasons:
+  - "Sender domain 'microsoft365-alerts.com' is not a Microsoft domain \u2014 all
+    legitimate Microsoft emails come from microsoft.com. "
+  - 'The email uses a realistic scenario (session timeout, location change) that
+    employees encounter regularly, reducing suspicion. '
+  - 'Adding a security threat ("unfamiliar location") pressures the user to act quickly
+    without verifying the source. '
+  - 'Legitimate Microsoft re-authentication always happens through the app or browser
+    directly, never through an emailed link. '
+  feedbackText: This was a Credential Harvesting attempt. The domain 'microsoft365-alerts.com'
+    is not Microsoft's real domain (microsoft.com). Legitimate session timeouts happen
+    in the browser or app, never through emailed links.
+  isDone: 0
